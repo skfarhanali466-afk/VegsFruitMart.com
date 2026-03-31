@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Orchard Fresh | Premium Fruits</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+        <link rel="stylesheet" href="styleCss/index.css"/>
+        <link rel="stylesheet" href="styleCss/FruitsCart.css">
+        <link rel="stylesheet" href="styleCss/VlegetablesCart.css">
+        <link rel="stylesheet" href="styleCss/Footer.css">
+        <style>
+
+            .my-padding-top{
+                padding-top: 255px;
+            }
+        
+            /* 2. Top Bar (Delivery Info) */
+            .header-top {
+                background-color: #222;
+                color: #48fe73;
+                font-size: 11px;
+                letter-spacing: 1px;
+                font-weight: bold;
+            }
+
+            .VibeGrown
+            {
+                color: rgb(228, 244, 229);
+            }
+                
+            .green{
+                color:#9bea42;
+            }
+            .textColorRed{
+                color: rgba(225, 46, 64, 0.961);
+                font-weight: bold;
+            }
+            .textColorGreen{
+                color: rgba(68, 228, 68, 0.66);
+                font-weight: bold;
+            } 
+
+            /* 3. Modern Navbar (Foodfarm Theme) */
+            .bg-dark-custom {
+                background-color: #1a1a1a !important;
+                padding: 12px 0;
+                border-bottom: 2px solid #8bc34a;
+                box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+            }
+
+
+            .brand-text {
+                font-size: 1.6rem;
+                font-weight: 800;
+                color: white;
+                text-decoration: none;
+            }
+
+            .nav-link {
+                color: #ffffff !important;
+                font-size: 13px;
+                font-weight: 600;
+                margin: 0 8px;
+                text-transform: uppercase;
+                transition: 0.3s ease;
+                position: relative;
+            }
+
+            .nav-link:hover, .nav-link.active {
+                color: #bfff00e7 !important;
+            }
+
+            .active1{
+                border-bottom: 2px solid #8bc34a;
+                text-decoration: none;
+                color: #86ee10;
+                font-weight: bold; 
+                padding: 7px;
+            }
+
+    
+            /* Hover Line Effect */
+            .nav-link::after {
+                content: '';
+                position: absolute;
+                width: 0;
+                height: 2px;
+                background: #7bff00;
+                bottom: 0;
+                left: 50%;
+                transition: 0.3s;
+                transform: translateX(-50%);
+            }
+
+            .nav-link:hover::after {
+                width: 100%;
+            }
+
+            a{
+                text-decoration: none;
+            }
+
+            /* 4. Premium Circular Cart Button */
+            .cart-btn-custom {
+                background-color: #8bc34a;
+                color: white;
+                width: 48px;
+                height: 48px;
+                border-radius: 50%;
+                border: 2px solid #8bc34a;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-size: 1.2rem;
+                transition: 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+                box-shadow: 0 5px 15px rgba(139, 195, 74, 0.4);
+            }
+
+            .cart-btn-custom:hover {
+                background-color: white;
+                color: #8bc34a;
+                transform: scale(1.1) rotate(10deg);
+            }
+
+            /* 5.Beautiful Badge*/
+            .cart-badge-count {
+                position: absolute;
+                top: -2px;
+                right: -2px;
+                background-color: #ff4757;
+                color: white;
+                font-size: 10px;
+                font-weight: 900;
+                width: 20px;
+                height: 20px;
+                border-radius: 50%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                border: 2px solid #1a1a1a;
+            }
+
+            /* Mobile View Fix */
+            @media (max-width: 991px) {
+                .navbar-collapse {
+                    background: #222;
+                    position: absolute;
+                    top: 0;
+                    left: 0;
+                    width: 100%;
+                    padding-top: 10px;
+                    margin-top: 66px;
+                    z-index: 1000;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <div  class="header">
+            
+                <nav class="navbar navbar-expand-lg navbar-dark bg-dark-custom fixed-top">
+                    <div class="container">
+                        
+                        <span class="navbar-brand d-flex align-item" href="#">
+                            <i class="fas fa-leaf green me-2 fs-3"></i>
+                            <span class="VibeGrown">Vegi<span class="green">M</span>art</span>
+                        </span>
+        
+                        <div class="collapse navbar-collapse" id="foodNav">
+                            <ul class="navbar-nav mx-auto align-items-center justify-content-center">
+                                <li class="nav-item"><a class="nav-link1 active1" href="index.html">HOME</a></li>
+                                <li class="nav-item"><a class="nav-link" href="aboutUs.html">ABOUT</a></li>
+                                <li class="nav-item"><a class="nav-link" href="fruits.html">FRUITS</a></li>
+                                <li class="nav-item"><a class="nav-link" href="vegetables.html">VEGETABLES</a></li>
+                                <li class="nav-item"><a class="nav-link" href="login.html">CONTACT</a></li>
+                            </ul>
+                        </div>
+        
+                        <!-- Toggler Button for Mobile -->
+                      <div class="d-flex align-items-center">
+                        <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#foodNav">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+        
+                        <div class="ms-lg-4">
+                            <a href="btn-add-to-cart.html" > 
+                                <button  class="btn cart-btn-custom Alert position-relative">
+                                    <i class="fas fa-shopping-basket"></i>
+                                    <span class="cart-badge-count" id="cart-count">0</span>
+                                </button>
+                            </a>
+                        </div>
+                    </div>
+                    </div>
+                </nav>
+         
+                <div class="container text-center hero-content fixed-top " >
+                    <div class="row my-padding-top">
+                         <div class="col-md-6 col-sm-12 col-12 ">
+                             <img src="Images.folder/FruitsAndVegetable.png" class="img-fluid">
+                         </div>
+                         <div class="col-md-6 col-sm-12 col-12  " style="padding-top: 90px;"  >
+                             <h1 class="display-3 fw-bold text-black" >Healthy Organic Food</h1><br/>
+                             <div style="padding-top: 90px;">
+                                <a href="FRUITS.html" class="btn btn-custom btn-lg" style=" margin-top:10px; margin-bottom: 90px;">show more</a>
+                             </div>
+                         </div>   
+                    </div>
+                 </div>
+                
+        </div>
+        
+           
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320"><path fill="#91a537" fill-opacity="1" d="M0,128L34.3,122.7C68.6,117,137,107,206,101.3C274.3,96,343,96,411,133.3C480,171,549,245,617,245.3C685.7,245,754,171,823,138.7C891.4,107,960,117,1029,144C1097.1,171,1166,213,1234,234.7C1302.9,256,1371,256,1406,256L1440,256L1440,0L1405.7,0C1371.4,0,1303,0,1234,0C1165.7,0,1097,0,1029,0C960,0,891,0,823,0C754.3,0,686,0,617,0C548.6,0,480,0,411,0C342.9,0,274,0,206,0C137.1,0,69,0,34,0L0,0Z"></path></svg>
+
+            
+        
+        
+        <div class="py-5">
+            <div class="container">
+                <div class="row g-4 text-center">
+                    <div class="col-md-4">
+                        <div class="feature-box">
+                            <i class="fas fa-carrot feature-icon"></i>
+                            <h5>100% Organic</h5>
+                            <p class="text-muted small">We work directly with certified organic farms.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="feature-box">
+                            <i class="fas fa-truck feature-icon"></i>
+                            <h5>Fast Delivery</h5>
+                            <p class="text-muted small">Same-day delivery for orders before 12 PM.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="feature-box">
+                            <i class="fas fa-undo feature-icon"></i>
+                            <h5>Easy Returns</h5>
+                            <p class="text-muted small">Not fresh? We will replace it immediately.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+       <br/><br/><br/>
+        <div class="container-fluid mb-5">
+           
+                    <div class="row">
+                        <div class="col-lg col-md-4 col-sm-4 col-6">
+                            <div class="fruit-card shadow-sm h-100">
+                                <div class="sale-badge">ON SALE</div>
+                                <div class="img-container">
+                                    <img src="Images.folder/apple.png" class="img-fluid fruit-img" alt="RoyalRedDelicious">
+                                </div>
+                                <div class="card-body-custom">
+                                    <br>
+                                    <h5 class="fruit-name">Royal/Red Delicious</h5><br/><br/>
+                                    <div class="price-box">
+                                        <span class="curr-price">Rs. 480</span>
+                                        <span class="old-price text-muted"><s>Rs. 515</s></span>
+                                    </div>
+                                    <button class="btn btn-add-custom w-100 btn-add-cart">
+                                        <i class="fas fa-shopping-basket me-2"></i>ADD TO CART
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg col-md-4 col-sm-4 col-6">
+                            <div class="fruit-card shadow-sm h-100">
+                                <div class="sale-badge">ON SALE</div>
+                                <div class="img-container">
+                                    <img src="Images.folder/Dragon_Fruit.png" class="img-fluid fruit-img" alt="RoyalRedDelicious">
+                                </div>
+                               
+                                <div class="card-body-custom">
+                                    <br>
+                                    <h5 class="fruit-name">DRAGON FRUIT </h5><br/><br/>
+                                    
+                                    <div class="price-box">
+                                        <span class="curr-price">Rs. 480</span>
+                                        <span class="old-price text-muted"><s>Rs. 515</s></span>
+                                    </div>
+                                    <button class="btn btn-add-custom w-100 btn-add-cart">
+                                        <i class="fas fa-shopping-basket me-2"></i>ADD TO CART
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-lg col-md-4 col-sm-4 col-6">
+                            <div class="fruit-card shadow-sm h-100">
+                                <div class="sale-badge">ON SALE</div>
+                                <div class="img-container">
+                                    <img src="Images.folder/Tomato_Hybrid.png" class="img-fluid fruit-img" alt="RoyalRedDelicious">
+                                </div>
+                                <div class="card-body-custom">
+                                    <br>
+                                    <h5 class="fruit-name">Tomato Hybrid</h5><br/><br/>
+                                    <div class="price-box">
+                                        <span class="curr-price">Rs. 480</span>
+                                        <span class="old-price text-muted"><s>Rs. 515</s></span>
+                                    </div>
+                                    <button class="btn VEGETABLES-add-custom w-100 btn-add-cart">
+                                        <i class="fas fa-shopping-basket me-2"></i>ADD TO CART
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg col-md-4 col-sm-4 col-6">
+                            <div class="fruit-card shadow-sm h-100">
+                                <div class="sale-badge">ON SALE</div>
+                                <div class="img-container">
+                                    <img src="Images.folder/Cucumber.png" class="img-fluid fruit-img" alt="RoyalRedDelicious">
+                                </div>
+                                <div class="card-body-custom">
+                                    <br>
+                                    <h5 class="fruit-name">CUCUMBER</h5><br/><br/>
+                                    <div class="price-box">
+                                        <span class="curr-price">Rs. 480</span>
+                                        <span class="old-price text-muted"><s>Rs. 515</s></span>
+                                    </div>
+                                    <button class="btn VEGETABLES-add-custom w-100 btn-add-cart">
+                                        <i class="fas fa-shopping-basket me-2"></i>ADD TO CART
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+               
+        </div>
+
+        <section class="py-5 bg-light">
+            <div class="container">
+                <h2 class="text-center fw-bold mb-5">Weekly Best Sellers</h2>
+                <div class="row g-2">
+                    
+
+                    <div class="col-md-6 col-sm-12">
+                        <div class="card product-card h-100">
+                            <img src="Images.folder/bannr1.jpg" class="card-img-top" alt="Oranges">
+                            <div class="card-body text-center">
+                                <div class="row">
+                                    <div class="col-12">
+                                        <h5 class="card-title">Fruits</h5>
+                                        <br/>
+                                    </div>
+                                    <div class="col-12">
+                                        <a href="FRUITS.html">
+                                            <button class="ShowMoreFruits">Show more</button>
+                                        </a>
+                                        <br/><br/><br/>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-sm-12">
+                        <div class="card product-card h-100">
+                            <img src="Images.folder/bannr2.jpg" class="card-img-top" alt="Apples">
+                            <div class="card-body text-center">
+                                <div class="row">
+                                    <div class="col-12">
+                                        <h5 class="card-title">Vegetables</h5>
+                                  <br/>
+                                    </div>
+                                    <div class="col-12">
+                                        <a href="VEGETABLES.html">
+                                            <button class="ShowMoreVegetables">Show more</button>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </section>
+
+       <!-- Footer Section -->
+        <footer class="footer">
+          <div class="footer-container">
+            <!-- Column 1 -->
+            <div class="footer-col">
+              <h4>Fresh & Healthy</h4>
+              <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="aboUtus.html">About</a></li>
+                <li><a href="fruits.html">Fruit</a></li>
+                <li><a href="vegetables.html">Vegetable</a></li>
+                <li ><a href="login.html">Contact us</a> </li>
+              </ul>
+            </div>
+        
+            <!-- Column 2 -->
+            <div class="footer-col">
+              <h4>Contact Us</h4>
+              <ul>
+                <li>Whatsapp: +91 0987654321 / <br/>+91 9988776655 </li>
+                <li>Email: SkFarhanaAli@gmail.com </li>
+              
+              </ul>
+            </div>
+        
+            <!-- Column 3 -->
+            <div class="footer-col">
+              <h4>Address</h4>
+             <p>
+                Meritana Digital Private Limited, Block A, Hafed Warehouse Complex, Ring Road Lawrence Road Wazirpur Depot, Delhi, North West Delhi, Delhi, 11003
+             </p>
+            </div>
+        
+            <!-- Column 4 (Newsletter) -->
+            <div class="footer-col newsletter">
+              <h4>Newsletter</h4>
+              <p>Subscribe for healthy tips & offers</p>
+              <form>
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit">Go</button>
+              </form>
+            </div>
+          </div>
+        
+          <!-- Bottom Bar -->
+          <div class="footer-bottom">
+            <p>© Copyrihgt Shaikh Farhan. Ali Rights Reserved 2026</p>
+          </div>
+        </footer>
+
+        
+
+        <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="btn-ADD-TO-CART.js"></script>
+        <script>
+            document.addEventListener('click', function (event) {
+                var foodNav = document.getElementById('foodNav');
+                var toggler = document.querySelector('.navbar-toggler');
+                
+                // Agar click navbar ke andar nahi hua hai aur menu khula hua hai
+                if (!foodNav.contains(event.target) && !toggler.contains(event.target) && foodNav.classList.contains('show')) {
+                    // Bootstrap collapse instance ko access karke hide kar dena
+                    var bsCollapse = new bootstrap.Collapse(foodNav);
+                    bsCollapse.hide();
+                }
+            });
+        </script>
+    </body>
+</html>

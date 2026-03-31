@@ -1,0 +1,31 @@
+/* 1. Global Styles */
+body {
+  background-color: #b0f1c9; /* Light Pink tone from your code */
+  padding-top: 70px; /* Navbar ke liye space */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* 2. Top Bar (Delivery Info) */
+.header-top {
+  background-color: #222;
+  color: #48fe73;
+  font-size: 11px;
+  letter-spacing: 1px;
+  font-weight: bold;
+}
+
+/* 3. Modern Navbar (Foodfarm Theme) */
+.bg-dark-custom {
+  background-color: #1a1a1a !important;
+  padding: 12px 0;
+  border-bottom: 2px solid #8bc34a;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+/* .brand-text {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: white;
+  text-decoration: none;
+} */
+

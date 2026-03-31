@@ -1,0 +1,147 @@
+body {
+    background-color: rgba(206, 225, 206, 0.534);
+    font-family: 'Outfit', sans-serif !important;
+    min-height: 100vh;
+}
+
+.about-box {
+    font-family: 'Outfit', sans-serif !important;
+    background-color: #1e3124; 
+    padding: 15px 30px;
+    font-weight: 600;
+    font-size: 32px;
+    display: inline-block;
+    border-radius: 5px;
+    letter-spacing: 0.5px; 
+}
+
+/* About Section Styles */
+
+
+.about-us-box {
+    font-family: 'Quicksand', sans-serif;
+    color: white;
+    padding: 10px 20px;
+    display: inline-block;
+    font-weight: 700; /* For a bold look */
+    border-radius: 4px; /* To slightly round the corners */
+}
+
+.about-header {
+    padding: 80px 0;
+    text-align: center;
+    color: #333;
+}
+
+.about-card {
+    background: rgba(255, 255, 255, 0.9);
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    overflow: hidden;
+    margin-bottom: 50px;
+}
+
+.mission-box {
+    background: #28a745;
+    color: white;
+    padding: 40px;
+    border-radius: 15px;
+    height: 100%;
+}
+
+.icon-box {
+    font-size: 3rem;
+    color: #28a745;
+    margin-bottom: 20px;
+}
+
+.feature-item {
+    padding: 20px;
+    transition: 0.3s;
+}
+
+.feature-item:hover {
+    transform: translateY(-5px);
+}
+
+.FruitsButton{
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 16px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.FruitsButton{
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 17px 1px 17px 1px;
+    font-size: 16px;
+    margin-top: 20px;
+    margin-left: 10px;
+    margin-bottom: 60px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.FruitsButton:hover{
+    background-color:  white;
+    color:#28a745 ;
+    border: 3px solid #28a745;
+    padding: 10px 20px;
+    border-radius: 17px 1px 17px 1px;
+    font-size: 16px;
+    margin-top: 10px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+.VegetablesButton{
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 1px 17px 1px 17px;
+    font-size: 16px;
+    margin-top: 20px;
+    margin-left: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.VegetablesButton:hover{
+    background-color:  white;
+    color:#28a745 ;
+    border: 3px solid #28a745;
+    padding: 10px 20px;
+    border-radius: 1px 17px 1px 17px;
+    font-size: 16px;
+    margin-top: 20px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+.text-box-color{
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    margin-bottom: 40px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: black;
+}
+
+.img{
+    width: 100%;
+    height: auto;
+    background-image: url('Images.folder/ABOUT_US.png');
+}
+
+.AboutUsImg{
+    background-color: white;
+} 

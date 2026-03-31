@@ -1,0 +1,15 @@
+  body{
+    background-color: #b0f1c9; /* Light Pink tone from your code */
+    padding-top: 70px; /* Space for November */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+
+  /* Mobile View Fix */
+    @media (max-width: 991px) {
+        .navbar-collapse {
+            background: #222;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 10px;
+        }
+    }
